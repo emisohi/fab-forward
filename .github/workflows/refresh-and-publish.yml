@@ -1,0 +1,70 @@
+name: Refresh data and publish Fab Forward
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # Daily at 22:17 UTC; deliberately off the top of the hour.
+    - cron: '17 22 * * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: fab-forward-pages
+  cancel-in-progress: false
+
+jobs:
+  refresh-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Set up Node for dashboard verification
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Test validation and retained-cache behavior
+        run: python3 -m unittest discover -s tests -v
+      - name: Refresh economic observations
+        env:
+          # Optional. Empty values select public FRED CSV and the public EIA table.
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+        run: python3 scripts/refresh.py
+      - name: Build standalone website
+        run: python3 scripts/build.py
+      - name: Check rendered dashboard and forecast behavior
+        run: node tests/test-site.cjs dist/index.html
+      - name: Preserve validated cache and check-status history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh source observations and check status"
+            git push origin HEAD:main
+          fi
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@v4
