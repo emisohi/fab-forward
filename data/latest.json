@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-10T16:51:32Z",
+  "last_attempt_at": "2026-12-11T11:36:13Z",
   "last_complete_success_at": null,
   "pipeline_status": "degraded",
   "schedule_configured": true,
@@ -34,7 +34,7 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-10T16:51:32Z",
+      "last_attempt_at": "2026-12-11T11:36:13Z",
       "last_success_at": null,
       "status": "error",
       "last_error": "Source connection failed; retained the last valid observations."
@@ -52,7 +52,7 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/CAPUTLG3344S",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-10T16:51:32Z",
+      "last_attempt_at": "2026-12-11T11:36:13Z",
       "last_success_at": null,
       "status": "error",
       "last_error": "Source connection failed; retained the last valid observations."
@@ -1354,7 +1354,7 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/IPG3344S",
       "snapshot_retrieved_on": "2026-12-07",
-      "last_attempt_at": "2026-12-10T16:51:32Z",
+      "last_attempt_at": "2026-12-11T11:36:13Z",
       "last_success_at": null,
       "status": "error",
       "last_error": "Source connection failed; retained the last valid observations."
@@ -1372,8 +1372,8 @@
       ],
       "source_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-10T16:51:32Z",
-      "last_success_at": "2026-12-10T16:51:32Z",
+      "last_attempt_at": "2026-12-11T11:36:13Z",
+      "last_success_at": "2026-12-11T11:36:13Z",
       "status": "ok",
       "last_error": null
     }
