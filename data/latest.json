@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-13T22:37:36Z",
-  "last_complete_success_at": "2026-12-13T22:37:36Z",
+  "last_attempt_at": "2026-12-13T22:54:13Z",
+  "last_complete_success_at": "2026-12-13T22:54:13Z",
   "pipeline_status": "ok",
   "schedule_configured": true,
   "sources": {
@@ -26966,8 +26966,8 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-13T22:37:36Z",
-      "last_success_at": "2026-12-13T22:37:36Z",
+      "last_attempt_at": "2026-12-13T22:54:13Z",
+      "last_success_at": "2026-12-13T22:54:13Z",
       "status": "ok",
       "last_error": null
     },
@@ -28268,8 +28268,8 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/CAPUTLG3344S",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-13T22:37:36Z",
-      "last_success_at": "2026-12-13T22:37:36Z",
+      "last_attempt_at": "2026-12-13T22:54:13Z",
+      "last_success_at": "2026-12-13T22:54:13Z",
       "status": "ok",
       "last_error": null
     },
@@ -29570,8 +29570,8 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/IPG3344S",
       "snapshot_retrieved_on": "2026-12-07",
-      "last_attempt_at": "2026-12-13T22:37:36Z",
-      "last_success_at": "2026-12-13T22:37:36Z",
+      "last_attempt_at": "2026-12-13T22:54:13Z",
+      "last_success_at": "2026-12-13T22:54:13Z",
       "status": "ok",
       "last_error": null
     },
@@ -29588,8 +29588,8 @@
       ],
       "source_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-13T22:37:36Z",
-      "last_success_at": "2026-12-13T22:37:36Z",
+      "last_attempt_at": "2026-12-13T22:54:13Z",
+      "last_success_at": "2026-12-13T22:54:13Z",
       "status": "ok",
       "last_error": null
     }
