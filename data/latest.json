@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-16T09:51:46Z",
-  "last_complete_success_at": "2026-12-16T09:51:46Z",
+  "last_attempt_at": "2026-12-17T02:29:49Z",
+  "last_complete_success_at": "2026-12-17T02:29:49Z",
   "pipeline_status": "ok",
   "schedule_configured": true,
   "sources": {
@@ -26970,12 +26970,16 @@
         [
           "2026-12-14",
           4.86
+        ],
+        [
+          "2026-12-15",
+          4.84
         ]
       ],
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-16T09:51:46Z",
-      "last_success_at": "2026-12-16T09:51:46Z",
+      "last_attempt_at": "2026-12-17T02:29:49Z",
+      "last_success_at": "2026-12-17T02:29:49Z",
       "status": "ok",
       "last_error": null
     },
@@ -28255,29 +28259,33 @@
         ],
         [
           "2026-06-01",
-          78.4596
+          78.436
         ],
         [
           "2026-07-01",
-          79.8286
+          79.7811
         ],
         [
           "2026-08-01",
-          79.7467
+          79.6755
         ],
         [
           "2026-09-01",
-          78.4306
+          79.3121
         ],
         [
           "2026-10-01",
-          80.3482
+          80.2073
+        ],
+        [
+          "2026-11-01",
+          80.0252
         ]
       ],
       "source_url": "https://fred.stlouisfed.org/series/CAPUTLG3344S",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-16T09:51:46Z",
-      "last_success_at": "2026-12-16T09:51:46Z",
+      "last_attempt_at": "2026-12-17T02:29:49Z",
+      "last_success_at": "2026-12-17T02:29:49Z",
       "status": "ok",
       "last_error": null
     },
@@ -29557,29 +29565,33 @@
         ],
         [
           "2026-06-01",
-          127.4866
+          127.4482
         ],
         [
           "2026-07-01",
-          131.1112
+          131.0331
         ],
         [
           "2026-08-01",
-          132.3969
+          132.2786
         ],
         [
           "2026-09-01",
-          131.6223
+          133.1016
         ],
         [
           "2026-10-01",
-          136.2966
+          136.0575
+        ],
+        [
+          "2026-11-01",
+          137.2035
         ]
       ],
       "source_url": "https://fred.stlouisfed.org/series/IPG3344S",
       "snapshot_retrieved_on": "2026-12-07",
-      "last_attempt_at": "2026-12-16T09:51:46Z",
-      "last_success_at": "2026-12-16T09:51:46Z",
+      "last_attempt_at": "2026-12-17T02:29:49Z",
+      "last_success_at": "2026-12-17T02:29:49Z",
       "status": "ok",
       "last_error": null
     },
@@ -29596,8 +29608,8 @@
       ],
       "source_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-16T09:51:46Z",
-      "last_success_at": "2026-12-16T09:51:46Z",
+      "last_attempt_at": "2026-12-17T02:29:49Z",
+      "last_success_at": "2026-12-17T02:29:49Z",
       "status": "ok",
       "last_error": null
     }
