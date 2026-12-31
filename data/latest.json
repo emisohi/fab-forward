@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-30T02:43:39Z",
-  "last_complete_success_at": "2026-12-30T02:43:39Z",
+  "last_attempt_at": "2026-12-31T02:46:19Z",
+  "last_complete_success_at": "2026-12-31T02:46:19Z",
   "pipeline_status": "ok",
   "schedule_configured": true,
   "sources": {
@@ -27006,12 +27006,16 @@
         [
           "2026-12-28",
           5.04
+        ],
+        [
+          "2026-12-29",
+          5.07
         ]
       ],
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-30T02:43:39Z",
-      "last_success_at": "2026-12-30T02:43:39Z",
+      "last_attempt_at": "2026-12-31T02:46:19Z",
+      "last_success_at": "2026-12-31T02:46:19Z",
       "status": "ok",
       "last_error": null
     },
@@ -28316,8 +28320,8 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/CAPUTLG3344S",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-30T02:43:39Z",
-      "last_success_at": "2026-12-30T02:43:39Z",
+      "last_attempt_at": "2026-12-31T02:46:19Z",
+      "last_success_at": "2026-12-31T02:46:19Z",
       "status": "ok",
       "last_error": null
     },
@@ -29622,8 +29626,8 @@
       ],
       "source_url": "https://fred.stlouisfed.org/series/IPG3344S",
       "snapshot_retrieved_on": "2026-12-07",
-      "last_attempt_at": "2026-12-30T02:43:39Z",
-      "last_success_at": "2026-12-30T02:43:39Z",
+      "last_attempt_at": "2026-12-31T02:46:19Z",
+      "last_success_at": "2026-12-31T02:46:19Z",
       "status": "ok",
       "last_error": null
     },
@@ -29644,8 +29648,8 @@
       ],
       "source_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "snapshot_retrieved_on": "2026-12-10",
-      "last_attempt_at": "2026-12-30T02:43:39Z",
-      "last_success_at": "2026-12-30T02:43:39Z",
+      "last_attempt_at": "2026-12-31T02:46:19Z",
+      "last_success_at": "2026-12-31T02:46:19Z",
       "status": "ok",
       "last_error": null
     }
